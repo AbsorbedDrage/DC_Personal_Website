@@ -1,1 +1,0 @@
-Open index.html to open the website. Very WIP.
